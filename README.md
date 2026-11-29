@@ -1,5 +1,5 @@
 # PsNee_Aio
-The ultimate mod based on ![PsNee](https://github.com/kalymos/psnee), my ![OneNee](https://github.com/Crx91/OneNee_Ch32v003) and  my latest ![Jap_Bios_Unlocker](https://github.com/Crx91/Ps1_Jap_Bios_Unlocker).                   
+The ultimate mod based on ![PsNee](https://github.com/kalymos/psnee), my ![OneNee](https://github.com/Crx91/OneNee_Ch32v003) and  my latest ![Universal_Bios_Unlocker](https://github.com/Crx91/Ps1_Universal_Bios_Unlocker).                   
 Unleash the power of your Ps1!
 
 Coded for the "10 cent" MCU CH32V003 using the powerful ch32fun development environment,                                                                                         
