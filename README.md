@@ -16,13 +16,13 @@ Features:
 - Allows boot backup games and backup VCD on SCPH-5903 consoles;
 - It uses an alternate and universal method of JAP bios patching “on the fly”. No more bios crash, no more timing problems and no more need to recompile the code for each Jap bios version;
 - Jumper settable, so you can move the chip from various models or change the settings\features without recompiling the code again!;
-- Precompiled BIN image ready to flash on ch32v00f4p6, no need to mess with Arduino IDE and compilers!;
+- Precompiled BIN image ready to flash on ch32v00f4p6 and Ch32v003f4u6, no need to mess with Arduino IDE and compilers!;
 - Ws2812b RGB output led to know the status of the chip!;
 - Fully open-source. (If you see this mod sold online, I am not getting a dime!);
 - Easily upgradeable onboard using a single wire (SDI) through the SWIO pin;
 - Original PsNee code by ramapcsx2 with kalymos updates and optimizations;
 - VCD detection code made by RepairBox;
-- Jap_Bios_Unlocker code made by Crx91 (me).
+- Universal_Bios_Unlocker code made by Crx91 (me).
 
 ## Supported MCU:
 -	Ch32v003f4p6 (TSSOP20 package).
